@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+<?import javafx.geometry.Insets?>
+<?import java.net.URL?>
+
+<VBox alignment="CENTER" spacing="15" xmlns:fx="http://javafx.com/fxml"
+      fx:controller="br.com.vetus.controller.LoginController" prefWidth="400" prefHeight="450">
+    <padding>
+        <Insets top="40" right="40" bottom="40" left="40"/>
+    </padding>
+
+    <stylesheets>
+        <URL value="@style.css" />
+    </stylesheets>
+
+    <Label text="VETUS" styleClass="label-header"/>
+    <Label text="Gestão de ILPI" style="-fx-font-size: 14px; -fx-text-fill: #7f8c8d;"/>
+    
+    <Region prefHeight="20"/>
+
+    <VBox spacing="5">
+        <Label text="E-mail:"/>
+        <TextField fx:id="emailField" promptText="usuario@vetus.com.br"/>
+    </VBox>
+
+    <VBox spacing="5">
+        <Label text="Senha:"/>
+        <PasswordField fx:id="senhaField" promptText="Digite sua senha"/>
+    </VBox>
+    
+    <Region prefHeight="10"/>
+
+    <Button text="Entrar" onAction="#handleLogin" maxWidth="Infinity" style="-fx-font-weight: bold;"/>
+    
+    <Label text="Esqueci minha senha" style="-fx-text-fill: #3498db; -fx-cursor: hand; -fx-underline: true;"/>
+</VBox>
